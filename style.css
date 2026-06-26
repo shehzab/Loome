@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body{
+ background: whitesmoke;
+ color: #211f1c;
+  font-family: "Playfair Display" serif;
+  overflow-x: hidden;
+}
+.page{
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 48px 64px 64px;
+  overflow: hidden;
+}
+header{
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo{
+  font-family:"Cormorant Garamond", serif ;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+nav ul{
+  display: flex;
+  gap: 50px;
+  list-style: none;
+}
+nav a{
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 5px;
+}
+.header-icons{
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.cart-bag{
+  font-size:25px;
+}
+.cart-badge{
+  position: absolute;
+  top: -1px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: olive;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.burger{
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.hero{
+  position:relative ;
+  gap: 60px;
+  z-index: 2;
+  display: flex;
+  margin-top: 65px;
+  align-items: flex-start;
+
+}
+.hero-text{
+  position: relative;
+  flex: 0 0 420px;
+}
+
+.eyebrow{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgb(75, 75, 1);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+.eyebrow i{
+  font-size: 20px;
+}
+h1{
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 75px;
+  line-height: 1.05;
+  margin-bottom: 22px;
+}
+.title-rule{
+  position:relative;
+  width: 70px;
+  height: 2px;
+  background: rgb(75, 75, 1);
+  margin-bottom: 20px;
+}
+.description{
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgb(56, 53, 53);
+  margin-bottom: 35px;
+  max-width: 350px;
+}
+.colors-row{
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 36px;
+}
+.colors-row .label{
+  font-weight: 800;
+  font-size: 15px;
+}
+.rounds{
+  position: relative;
+  width: 100px;
+  height: 33px;
+  
+}
+.round{
+  position: absolute;
+  top: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50px;
+  border: 3px solid rgb(255, 255, 255);
+  box-shadow: 0 0 0 1px rgb(241, 202, 202);
+
+}
+.round.s1{
+  left: 0;
+  background-color: olive;
+  z-index: 3;
+}
+.round.s2{
+  left: 24px;
+  background-color: grey;
+  z-index: 2;
+}
+.round.s3{
+  left: 60px;
+  background-color: pink;
+  z-index: 1;
+}
+
+.details-head{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+.details-head .rule{
+  width: 15px;
+  height: 2px;
+  background-color: black;
+}
+.details-text{
+  font-size: 14px;
+  line-height:1.75;
+  color: rgb(56, 53, 53);
+  max-width: 350px;
+  margin-bottom: 40px;
+  line-height: 1.2;
+
+}
+.features{
+  display: flex;
+  gap: 34px;
+}
+.feature{
+  position: relative;
+  text-align: center;
+  width: 90px;
+}
+.feature .circle{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background:rgb(214, 214, 195) ;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 22px;
+  color: #211f1c;
+}
+.feature span{
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.vert-label{
+  position: relative;
+  flex: 0 0 28px;
+  align-self: stretch;
+}
+.vert-label .label-text{
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+  font-size: 21px;
+  white-space: nowrap;
+}
+.vert-label .label-line{
+  position: absolute;
+  left: 50%;
+  bottom: 35px;
+  width: 1px;
+  height: 60px;
+  background: #211f1c;
+  transform: translateX(-50%);
+}
+
+.hero-right{
+  position: relative;
+  display: flex;
+  gap: 20px;
+  flex: 1;
+}
+.product-frame{
+  position: relative;
+  flex: 1;
+  border-radius: 25px;
+  overflow: hidden;
+  aspect-ratio: 760/650;
+  background: #888;
+}
+.product-frame img{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.price-badge{
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  background: white;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 19px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
+}
+
+.rating-badge{
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  background: white;
+  padding: 12px 22px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 19px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rating-badge i{
+  color: #6e7a4f;
+  font-size: 14px;
+}
+
+.add-to-bag{
+  position: absolute;
+  bottom: -0px;
+  right: 35px;
+  width: 125px;
+  height:125px;
+  border-radius: 50%;
+  background: #5c6843;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 14px 30px rgba(0,0,0,.25);
+  border: 5px solid #d8cfc0;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.add-to-bag i{
+  font-size: 24px;
+}
+
+.thumbs{
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 118px;
+}
+.thumb{
+  position: relative;
+  width: 118px;
+  height:118px ;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ccc;
+}
+.thumb.active{
+  box-shadow: 0 0 0 2px #6e7a4f;
+}
+
+.trust-bar{
+  position: relative;
+  margin-top: 30pxpx;
+  width: 50%;
+  margin-left: calc(420px + 28px);
+  background: white;
+  border-radius: 20px;
+  padding: 22px 35px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0 8px 25px rgba(0,0,0,.25);
+}
+.trust-item{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 15px;
+}
+
+.trust-item b{
+  display: block;
+  font-size: 15px;
+}
+.trust-item .sub{
+  color: #54504a;
+  font-size:14px ;
+}
+.divider{
+  width: 1px;
+  background: #d8cfc0;
+  align-self: stretch;
+}
+
